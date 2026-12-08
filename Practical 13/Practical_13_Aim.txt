@@ -1,0 +1,22 @@
+Practical No. : 13
+Subject       : Introduction to Web Technologies (26CSE0106)
+Name          : Palak Goyal   Roll No.: 2610991066   Group: G-10
+Programme     : B.E. (CSE), Batch 2026, Chitkara University, Punjab
+Submitted To  : Mr. Abhishek Khanna
+
+AIM
+---
+Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+CONCEPTS / TECHNOLOGIES USED
+----------------------------
+CSS box model: margin, padding, border, background, width, height, box-sizing
+
+FILES IN THIS FOLDER
+--------------------
+Practical_13.html
+Practical_13_Aim.txt
+
+HOW TO RUN / NOTES
+------------------
+Open Practical_13.html in any browser.

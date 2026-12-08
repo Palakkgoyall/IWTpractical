@@ -1,0 +1,22 @@
+Practical No. : 21
+Subject       : Introduction to Web Technologies (26CSE0106)
+Name          : Palak Goyal   Roll No.: 2610991066   Group: G-10
+Programme     : B.E. (CSE), Batch 2026, Chitkara University, Punjab
+Submitted To  : Mr. Abhishek Khanna
+
+AIM
+---
+A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+
+CONCEPTS / TECHNOLOGIES USED
+----------------------------
+Cross-browser/screen-size testing and optimisation (lazy loading, responsive images)
+
+FILES IN THIS FOLDER
+--------------------
+Practical_21.html
+Practical_21_Aim.txt
+
+HOW TO RUN / NOTES
+------------------
+Needs music.jpg, dance.jpg, technical.jpg in the same folder (not part of the source file).

@@ -1,0 +1,22 @@
+Practical No. : 12
+Subject       : Introduction to Web Technologies (26CSE0106)
+Name          : Palak Goyal   Roll No.: 2610991066   Group: G-10
+Programme     : B.E. (CSE), Batch 2026, Chitkara University, Punjab
+Submitted To  : Mr. Abhishek Khanna
+
+AIM
+---
+Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+
+CONCEPTS / TECHNOLOGIES USED
+----------------------------
+CSS element, class, ID, attribute and combined selectors; specificity; inheritance
+
+FILES IN THIS FOLDER
+--------------------
+Practical_12.html
+Practical_12_Aim.txt
+
+HOW TO RUN / NOTES
+------------------
+Open Practical_12.html in any browser.

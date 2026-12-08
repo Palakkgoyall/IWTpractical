@@ -1,0 +1,22 @@
+Practical No. : 10
+Subject       : Introduction to Web Technologies (26CSE0106)
+Name          : Palak Goyal   Roll No.: 2610991066   Group: G-10
+Programme     : B.E. (CSE), Batch 2026, Chitkara University, Punjab
+Submitted To  : Mr. Abhishek Khanna
+
+AIM
+---
+Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+CONCEPTS / TECHNOLOGIES USED
+----------------------------
+Accessibility: semantic elements, labels, alt text, ARIA, skip link, keyboard-friendly navigation
+
+FILES IN THIS FOLDER
+--------------------
+Practical_10.html
+Practical_10_Aim.txt
+
+HOW TO RUN / NOTES
+------------------
+Open Practical_10.html. Optional campus.jpg in the same folder.

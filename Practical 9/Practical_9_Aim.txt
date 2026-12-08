@@ -1,0 +1,22 @@
+Practical No. : 9
+Subject       : Introduction to Web Technologies (26CSE0106)
+Name          : Palak Goyal   Roll No.: 2610991066   Group: G-10
+Programme     : B.E. (CSE), Batch 2026, Chitkara University, Punjab
+Submitted To  : Mr. Abhishek Khanna
+
+AIM
+---
+Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages. Apply basic UI/UX principles to ensure that the interface is intuitive, consistent, and easy to navigate.
+
+CONCEPTS / TECHNOLOGIES USED
+----------------------------
+Student portal UI/UX: navigation, sections, buttons, form, feedback messages
+
+FILES IN THIS FOLDER
+--------------------
+Practical_9.html
+Practical_9_Aim.txt
+
+HOW TO RUN / NOTES
+------------------
+Open Practical_9.html in any browser.

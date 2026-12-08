@@ -1,0 +1,45 @@
+Practical No. : 1
+Subject       : Introduction to Web Technologies (26CSE0106)
+Name          : Palak Goyal   Roll No.: 2610991066   Group: G-10
+Programme     : B.E. (CSE), Batch 2026, Chitkara University, Punjab
+Submitted To  : Mr. Abhishek Khanna
+
+AIM
+---
+Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
+
+CONCEPTS / TECHNOLOGIES USED
+----------------------------
+Client-server model, HTTP request/response, status codes, Browser Developer Tools (Network tab)
+
+FILES IN THIS FOLDER
+--------------------
+(theory practical - no source code file)
+Practical_1_Aim.txt
+
+HOW TO RUN / NOTES
+------------------
+Theory/observation practical - no code file. Open DevTools with F12 > Network tab on any website and observe requests.
+
+THEORY AND OBSERVATION (from practical file)
+--------------------------------------------
+Client–Server Architecture
+Client–server architecture is a network model in which work is divided between clients and servers. A client (such as a web browser) requests a resource, and a server stores resources and sends them back in response. The World Wide Web is built on this model.
+Working of the Web
+1. The user types a URL in the browser.
+2. DNS converts the domain name into an IP address.
+3. The browser connects to the server and sends an HTTP request.
+4. The server processes it and sends back an HTTP response.
+5. The browser requests the CSS, JavaScript and images, then renders the page.
+HTTP (HyperText Transfer Protocol)
+HTTP is the protocol used for communication between web clients and servers. It is stateless, meaning each request is independent. HTTPS is the secure version, which uses SSL/TLS encryption.
+HTTP Request
+An HTTP request is a message sent by the client (browser) to the server to ask for a resource, such as a webpage, image or form submission. It has a request line (for example GET /index.html HTTP/1.1), request headers (such as Host, User-Agent, Accept) and an optional body. The body carries data and is mostly used with POST requests, while GET requests send data in the URL.
+HTTP Response
+A response has a status line (for example HTTP/1.1 200 OK), response headers (such as Content-Type, Content-Length) and the response body (HTML, JSON or an image).
+
+HTTP Status Codes
+Browser Developer Tools
+Developer Tools are built-in browser tools used to inspect and debug web pages, opened with F12. The Network tab records every request made by a page and shows its method, status code, headers, response content and loading time. It helps in finding failed requests (such as 404 errors) and slow-loading files.
+Observation:
+Using Browser Developer Tools, the communication between the client and the server was observed. The Network tab showed the HTTP requests made by the browser, and on selecting a request, its request headers, response headers, status code (200 OK) and response data were examined.

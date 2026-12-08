@@ -1,0 +1,22 @@
+Practical No. : 8
+Subject       : Introduction to Web Technologies (26CSE0106)
+Name          : Palak Goyal   Roll No.: 2610991066   Group: G-10
+Programme     : B.E. (CSE), Batch 2026, Chitkara University, Punjab
+Submitted To  : Mr. Abhishek Khanna
+
+AIM
+---
+Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices
+
+CONCEPTS / TECHNOLOGIES USED
+----------------------------
+Meta tags, favicon, page title, semantic elements, basic SEO
+
+FILES IN THIS FOLDER
+--------------------
+Practical_8.html
+Practical_8_Aim.txt
+
+HOW TO RUN / NOTES
+------------------
+Open Practical_8.html. Optional favicon.ico in the same folder.

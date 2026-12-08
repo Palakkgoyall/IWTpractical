@@ -1,0 +1,22 @@
+Practical No. : 22
+Subject       : Introduction to Web Technologies (26CSE0106)
+Name          : Palak Goyal   Roll No.: 2610991066   Group: G-10
+Programme     : B.E. (CSE), Batch 2026, Chitkara University, Punjab
+Submitted To  : Mr. Abhishek Khanna
+
+AIM
+---
+Deploy a tested and optimized static website on GitHub Pages. Create and configure the repository, upload the required website files.
+
+CONCEPTS / TECHNOLOGIES USED
+----------------------------
+Deploying a static website on GitHub Pages
+
+FILES IN THIS FOLDER
+--------------------
+Practical_22.html
+Practical_22_Aim.txt
+
+HOW TO RUN / NOTES
+------------------
+Upload index.html (this file) to a GitHub repo and enable Pages. Saved as Practical_22.html; rename to index.html in the repo.

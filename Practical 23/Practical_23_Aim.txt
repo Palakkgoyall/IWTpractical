@@ -1,0 +1,22 @@
+Practical No. : 23
+Subject       : Introduction to Web Technologies (26CSE0106)
+Name          : Palak Goyal   Roll No.: 2610991066   Group: G-10
+Programme     : B.E. (CSE), Batch 2026, Chitkara University, Punjab
+Submitted To  : Mr. Abhishek Khanna
+
+AIM
+---
+Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+CONCEPTS / TECHNOLOGIES USED
+----------------------------
+Website maintenance: content update, link check, HTML/CSS validation, accessibility, responsiveness
+
+FILES IN THIS FOLDER
+--------------------
+Practical_23.html
+Practical_23_Aim.txt
+
+HOW TO RUN / NOTES
+------------------
+Open Practical_23.html in any browser.

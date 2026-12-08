@@ -1,0 +1,22 @@
+Practical No. : 18
+Subject       : Introduction to Web Technologies (26CSE0106)
+Name          : Palak Goyal   Roll No.: 2610991066   Group: G-10
+Programme     : B.E. (CSE), Batch 2026, Chitkara University, Punjab
+Submitted To  : Mr. Abhishek Khanna
+
+AIM
+---
+Develop a Web Page Layout using Bootstrap Grid System and Utility Classes.
+
+CONCEPTS / TECHNOLOGIES USED
+----------------------------
+Bootstrap 5 grid system and utility classes
+
+FILES IN THIS FOLDER
+--------------------
+Practical_18.html
+Practical_18_Aim.txt
+
+HOW TO RUN / NOTES
+------------------
+Open Practical_18.html (needs internet for the Bootstrap CDN).

@@ -1,0 +1,23 @@
+Practical No. : 20
+Subject       : Introduction to Web Technologies (26CSE0106)
+Name          : Palak Goyal   Roll No.: 2610991066   Group: G-10
+Programme     : B.E. (CSE), Batch 2026, Chitkara University, Punjab
+Submitted To  : Mr. Abhishek Khanna
+
+AIM
+---
+A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+
+CONCEPTS / TECHNOLOGIES USED
+----------------------------
+Debugging HTML/CSS errors with DevTools and validation
+
+FILES IN THIS FOLDER
+--------------------
+Practical_20.html
+Practical_20_incorrect.html
+Practical_20_Aim.txt
+
+HOW TO RUN / NOTES
+------------------
+Practical_20_incorrect.html = original with errors; Practical_20.html = corrected version.

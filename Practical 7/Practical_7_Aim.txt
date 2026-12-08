@@ -1,0 +1,22 @@
+Practical No. : 7
+Subject       : Introduction to Web Technologies (26CSE0106)
+Name          : Palak Goyal   Roll No.: 2610991066   Group: G-10
+Programme     : B.E. (CSE), Batch 2026, Chitkara University, Punjab
+Submitted To  : Mr. Abhishek Khanna
+
+AIM
+---
+Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+CONCEPTS / TECHNOLOGIES USED
+----------------------------
+HTML5 form validation: required, pattern, min, max, minlength, maxlength, email, tel, date
+
+FILES IN THIS FOLDER
+--------------------
+Practical_7.html
+Practical_7_Aim.txt
+
+HOW TO RUN / NOTES
+------------------
+Open Practical_7.html and try submitting invalid values.
